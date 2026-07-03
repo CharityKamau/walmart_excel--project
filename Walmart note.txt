@@ -1,0 +1,15 @@
+1.What is the total revenue generated?
+2.Which branch has the highest sales?
+3.Which city has the highest number of transactions?
+4.Which category sells the most products?
+5.What is average rating per branch?
+6.Whch payment method is used the most?
+7.What is the total profit?
+8.Which branch is the most profitable?
+9.What is the average transaction value?
+10.At what time of the day are sales highest?
+11.Which day of the week has the highest sales?
+12.Which category contributes the most profit?
+13.Is there a relationship between rating and revenue?
+14.Which city generates the highest profit?
+15.What is the busiest hour for each branch?
